@@ -7,7 +7,7 @@
  * [data-af="type"] tipo di intervento; gli altri campi compilati finiscono nella descrizione come "Etichetta: valore".
  */
 (function () {
-  var ARCHFLOW = 'https://gestionale-architetti.vercel.app/api/public/leads';
+  var ARCHFLOW = 'https://archflow.architettisicilia.it/api/public/leads';
   var STUDIO = 'studio-4e';
   var TEXT = {
     it: {
